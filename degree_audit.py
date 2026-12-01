@@ -60,7 +60,7 @@ def show_progress():
     not_started = credits_for("not_started")
     percent = (completed / total * 100) if total > 0 else 0.0
 
-    print("\n--- Degree Progress ---")
+    print("\n Degree Progress ")
     print(f"Total required credits: {total}")
     print(f"Completed credits:      {completed}")
     print(f"Credits in progress:    {in_progress}")
@@ -81,7 +81,7 @@ def search_course():
 
 #Show menu options
 def show_menu():
-    print("\n===== Degree Audit Menu =====")
+    print("\nDegree Audit Menu: ")
     print("1. View degree progress")
     print("2. View completed courses")
     print("3. View courses in progress")
@@ -112,7 +112,7 @@ def run_menu():
             print("Bye Bye")
             break
         else:
-            print("Invalid choice. Please enter a number from 1 to 7.")
+            print("Not an option. Please enter a number from 1 to 7.")
 
 #Part that shows option menu or quits
 def main():
